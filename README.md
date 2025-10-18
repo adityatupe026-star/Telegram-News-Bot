@@ -55,7 +55,7 @@ Contributions are welcome! Feel free to open issues or submit pull requests.
 
 Aditya Tupe
 
-* **LinkedIn:** [www.linkedin.com/in/aditya-tupe-4735a8380]
+* **LinkedIn:** [www.linkedin.com/in/aditya-tupe-45]
 * **Email:** [adityatupe026@gmail.com]
 * **GitHub:** [(https://github.com/adityatupe026-star)]
 
